@@ -14,7 +14,7 @@
   var CONFIG = {
     STRIPE_149: "https://buy.stripe.com/4gMdR9epO7kY5k1bHk0kE03",       // Stripe Payment Link: Website Plan, 149/mo
     STRIPE_997: "https://buy.stripe.com/fZu5kDdlK5cQeUB8v80kE04",    // Stripe Payment Link: Own it, 997 once + Watch 49/mo
-    UMAMI_ID: "[UMAMI_WEBSITE_ID]",        // Umami Cloud website ID (Settings > Websites > Edit)
+    UMAMI_ID: "43b9072b-de29-4e03-867e-8004aff4e612",        // Umami Cloud website ID (Settings > Websites > Edit)
     PHONE_DISPLAY: "(251) 270-2313",
     PHONE_E164: "+12512702313",
     AGREEMENT_URL: "/agreement",
